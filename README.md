@@ -31,10 +31,19 @@ I have 1 year of production experience maintaining and evolving enterprise Java 
 **Cloud, DevOps & Tools**
 
 <p>
-  <img src="./assets/aws.svg" alt="AWS" title="AWS" height="40" />&nbsp;&nbsp;
-  <img src="./assets/docker.svg" alt="Docker" title="Docker" height="40" />&nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/aws_dark.svg" />
+    <img src="./assets/aws.svg" alt="AWS" title="AWS" height="40" />
+  </picture>&nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/docker-dark.svg" />
+    <img src="./assets/docker.svg" alt="Docker" title="Docker" height="40" />
+  </picture>&nbsp;&nbsp;
   <img src="./assets/git.svg" alt="Git" title="Git" height="40" />&nbsp;&nbsp;
-  <img src="./assets/github.svg" alt="GitHub" title="GitHub" height="40" />&nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/github_dark.svg" />
+    <img src="./assets/github.svg" alt="GitHub" title="GitHub" height="40" />
+  </picture>&nbsp;&nbsp;
   <img src="./assets/antigravity.svg" alt="Antigravity" title="Antigravity" height="40" />
 </p>
 

@@ -51,6 +51,14 @@ Full-stack project management application with real-time Kanban boards.
 
 ## Connect
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-dixonguerrero.dev-12233f?style=for-the-badge&logo=astro&logoColor=white)](https://dixonguerrero.dev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Dixon_Guerrero-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dixonguerrero/)
-[![Email](https://img.shields.io/badge/Email-dixonguerrero.dev%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dixonguerrero.dev@gmail.com)
+<p>
+  <a href="https://dixonguerrero.dev" target="_blank">
+    <img src="./assets/dixonguerrero.svg" alt="Portfolio" title="dixonguerrero.dev" height="36" />
+  </a>&nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/dixonguerrero/" target="_blank">
+    <img src="./assets/linkedin.svg" alt="LinkedIn" title="LinkedIn" height="36" />
+  </a>&nbsp;&nbsp;&nbsp;
+  <a href="mailto:dixonguerrero.dev@gmail.com">
+    <img src="./assets/gmail.svg" alt="Email" title="dixonguerrero.dev@gmail.com" height="36" />
+  </a>
+</p>

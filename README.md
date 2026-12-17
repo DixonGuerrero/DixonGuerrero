@@ -11,26 +11,32 @@ I have 1 year of production experience maintaining and evolving enterprise Java 
 
 ## Tech Stack
 
-**Languages & Backend**  
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
-![Hibernate](https://img.shields.io/badge/JPA_%2F_Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+**Languages & Backend**
 
-**Databases**  
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+<p>
+  <img src="./assets/java.svg" alt="Java" title="Java" height="40" />&nbsp;&nbsp;
+  <img src="./assets/spring.svg" alt="Spring Boot" title="Spring Boot" height="40" />&nbsp;&nbsp;
+  <img src="./assets/jwt.svg" alt="JWT" title="JWT" height="40" />&nbsp;&nbsp;
+  <img src="./assets/javascript.svg" alt="JavaScript" title="JavaScript" height="40" />
+</p>
 
-**Cloud & DevOps**  
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+**Databases**
+
+<p>
+  <img src="./assets/postgresql.svg" alt="PostgreSQL" title="PostgreSQL" height="40" />&nbsp;&nbsp;
+  <img src="./assets/mysql.svg" alt="MySQL" title="MySQL" height="40" />&nbsp;&nbsp;
+  <img src="./assets/sql-server.svg" alt="SQL Server" title="SQL Server" height="40" />
+</p>
+
+**Cloud, DevOps & Tools**
+
+<p>
+  <img src="./assets/aws.svg" alt="AWS" title="AWS" height="40" />&nbsp;&nbsp;
+  <img src="./assets/docker.svg" alt="Docker" title="Docker" height="40" />&nbsp;&nbsp;
+  <img src="./assets/git.svg" alt="Git" title="Git" height="40" />&nbsp;&nbsp;
+  <img src="./assets/github.svg" alt="GitHub" title="GitHub" height="40" />&nbsp;&nbsp;
+  <img src="./assets/antigravity.svg" alt="Antigravity" title="Antigravity" height="40" />
+</p>
 
 ---
 

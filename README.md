@@ -25,7 +25,8 @@ I have 1 year of production experience maintaining and evolving enterprise Java 
 <p>
   <img src="./assets/postgresql.svg" alt="PostgreSQL" title="PostgreSQL" height="40" />&nbsp;&nbsp;
   <img src="./assets/mysql.svg" alt="MySQL" title="MySQL" height="40" />&nbsp;&nbsp;
-  <img src="./assets/sql-server.svg" alt="SQL Server" title="SQL Server" height="40" />
+  <img src="./assets/sql-server.svg" alt="SQL Server" title="SQL Server" height="40" />&nbsp;&nbsp;
+  <img src="./assets/sqlite.svg" alt="SQLite" title="SQLite" height="40" />
 </p>
 
 **Cloud, DevOps & Tools**
